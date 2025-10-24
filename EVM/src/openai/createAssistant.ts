@@ -12,7 +12,7 @@ export async function createAssistant(client: OpenAI): Promise<Assistant> {
   // Create the assistant with the specified model, name, instructions and tools.
   return await client.beta.assistants.create({
     // The model to use for the assistant.
-    model: "gpt-4o-mini",
+    model: "gpt-4.1-mini-2025-04-14",
     // The name of the assistant.
     name: "Darth Vader",
     // The instructions to provide to the assistant.

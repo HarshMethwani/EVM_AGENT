@@ -38,7 +38,7 @@ export async function handleRunToolCalls(
         // Return the tool output with the tool call ID
         return {
           tool_call_id: tool.id,
-          output: String(output),
+          output: typeof output === 'object' ? JSON.stringify(output) : String(output),
         };
       } catch (error) {
         // Return an error message with the tool call ID

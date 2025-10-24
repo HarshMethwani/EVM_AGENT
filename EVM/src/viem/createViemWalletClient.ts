@@ -1,9 +1,9 @@
 import { createWalletClient, http } from "viem";
 import { privateKeyToAccount } from "viem/accounts";
-import { avalancheFuji } from "viem/chains";
+import { sepolia } from "viem/chains";
 
 /**
- * Creates a new Viem wallet client connected to the Avalanche Fuji testnet.
+ * Creates a new Viem wallet client connected to the Sepolia ETH testnet.
  *
  * A wallet client is a client that is connected to a specific wallet and
  * can therefore perform write operations.
@@ -26,7 +26,7 @@ export function createViemWalletClient() {
   // Create the wallet client
   return createWalletClient({
     account,
-    chain: avalancheFuji,
+    chain: sepolia,
     transport: http(),
   });
 }
